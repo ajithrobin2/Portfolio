@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    
+    <header>
+        <nav class="container">
+            <h1 class="logo">Your Name<span>.dev</span></h1>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#tech">Tech Stack</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        
+        <section id="about" class="hero">
+            <div class="hero-content">
+                <h2>Hi, I'm **[Your Name]** 👋</h2>
+                <h3>A **CS Undergrad** at FRCRCE Bandra.</h3>
+                <p>
+                    I'm passionate about building scalable software solutions and exploring the intersection of [Your specific interest, e.g., AI/ML or Web Development] and computer science principles. Always learning and committed to clean code!
+                </p>
+                <div class="social-links">
+                    <a href="[Your GitHub URL]" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                    <a href="[Your LinkedIn URL]" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                </div>
+            </div>
+            
+        </section>
+
+        <section id="tech" class="tech-stack section-padding">
+            <h2>🛠️ Tech Stack</h2>
+            <div class="tech-grid">
+                <div class="tech-item">
+                    <i class="fab fa-python"></i>
+                    <span>Python</span>
+                </div>
+                <div class="tech-item">
+                    <i class="fab fa-java"></i>
+                    <span>Java / C++</span>
+                </div>
+                <div class="tech-item">
+                    <i class="fab fa-html5"></i>
+                    <span>HTML/CSS/JS</span>
+                </div>
+                
+                <div class="tech-item">
+                    <i class="fab fa-react"></i>
+                    <span>React / Angular</span>
+                </div>
+                <div class="tech-item">
+                    <i class="fas fa-database"></i>
+                    <span>SQL / MongoDB</span>
+                </div>
+                <div class="tech-item">
+                    <i class="fab fa-node-js"></i>
+                    <span>Node.js / Express</span>
+                </div>
+
+                <div class="tech-item">
+                    <i class="fab fa-git-alt"></i>
+                    <span>Git / GitHub</span>
+                </div>
+                <div class="tech-item">
+                    <i class="fas fa-cloud"></i>
+                    <span>AWS / Azure</span>
+                </div>
+                <div class="tech-item">
+                    <i class="fab fa-docker"></i>
+                    <span>Docker</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects section-padding">
+            <h2>💡 Random GitHub Projects</h2>
+            <div class="project-grid">
+                
+                <article class="project-card">
+                    <h3>Project Name 1</h3>
+                    <p class="project-description">A [brief description, e.g., MERN stack blog platform] focusing on [key feature].</p>
+                    <p class="project-tech">Tech: **React, Node.js, MongoDB**</p>
+                    <a href="[GitHub Repo Link]" target="_blank" class="project-link">
+                        View Code <i class="fas fa-arrow-right"></i>
+                    </a>
+                </article>
+
+                <article class="project-card">
+                    <h3>Project Name 2</h3>
+                    <p class="project-description">Implemented [algorithm, e.g., A* search] in Python to solve [problem].</p>
+                    <p class="project-tech">Tech: **Python, Algorithms**</p>
+                    <a href="[GitHub Repo Link]" target="_blank" class="project-link">
+                        View Code <i class="fas fa-arrow-right"></i>
+                    </a>
+                </article>
+
+                <article class="project-card">
+                    <h3>Project Name 3</h3>
+                    <p class="project-description">A simple [type of app, e.g., Android app] for [purpose, e.g., tracking college tasks].</p>
+                    <p class="project-tech">Tech: **Java, Android SDK**</p>
+                    <a href="[GitHub Repo Link]" target="_blank" class="project-link">
+                        View Code <i class="fas fa-arrow-right"></i>
+                    </a>
+                </article>
+                
+            </div>
+        </section>
+
+        <section id="contact" class="contact section-padding">
+            <h2>📧 Get In Touch</h2>
+            <p>I'm currently looking for internships and open to collaboration. Let's build something great!</p>
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </d1`iv>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+                <p id="form-message" class="hidden"></p>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Your Name. Built with 💖 and Code.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
